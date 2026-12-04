@@ -21,6 +21,8 @@ Example prompts:
 
 Needs Node.js 18 or newer.
 
+First, download or clone this repo, open a terminal in its folder and run: npm install
+
 ```json
 {
   "mcpServers": {
